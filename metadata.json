@@ -1,0 +1,59 @@
+{
+  "siteId": "medicine-storage-management",
+  "generatedAt": "2026-06-04T11:35:01.036373",
+  "categories": [
+    "beginner-medicine-storage-management",
+    "advanced-medicine-storage-management",
+    "tips-medicine-storage-management",
+    "history-medicine-storage-management",
+    "trending-medicine-storage-management",
+    "tutorials-medicine-storage-management"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-medicine-storage-management",
+      "category_name": "Beginner Medicine Storage Management"
+    },
+    {
+      "category_slug": "advanced-medicine-storage-management",
+      "category_name": "Advanced Medicine Storage Management"
+    },
+    {
+      "category_slug": "tips-medicine-storage-management",
+      "category_name": "Medicine Storage Management Tips"
+    },
+    {
+      "category_slug": "history-medicine-storage-management",
+      "category_name": "Medicine Storage Management History"
+    },
+    {
+      "category_slug": "trending-medicine-storage-management",
+      "category_name": "Trending Medicine Storage Management"
+    },
+    {
+      "category_slug": "tutorials-medicine-storage-management",
+      "category_name": "Medicine Storage Management Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "medicine-storage-management",
+    "color_scheme": {
+      "name": "Warm Orange",
+      "primary": "#c2410c",
+      "secondary": "#f97316",
+      "accent": "#fdba74",
+      "background": "#fff7ed",
+      "text": "#7c2d12",
+      "light": "#ffedd5"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "topbar",
+    "site_title": "Medicine Storage Management Central",
+    "articles_per_row": 1
+  }
+}
